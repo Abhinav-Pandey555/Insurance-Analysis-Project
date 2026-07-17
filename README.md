@@ -4,7 +4,7 @@ This repository contains an end-to-end **Insurance Portfolio Analysis Dashboard*
 
 ---
 
-# 🔍 Project Overview
+#  Project Overview
 
 The primary objective of this project is to analyze insurance portfolio data to help stakeholders monitor business performance, understand customer demographics, evaluate claim trends, and make data-driven decisions.
 
@@ -19,7 +19,7 @@ The project follows a complete cloud analytics workflow:
 
 ---
 
-# ✅ Key Features
+#  Key Features
 
 ## ☁️ Cloud Data Pipeline
 
@@ -30,7 +30,7 @@ The project follows a complete cloud analytics workflow:
 
 ---
 
-## 🔄 ETL & Data Preparation
+##  ETL & Data Preparation
 
 * Imported insurance data from AWS S3 into Snowflake.
 * Cleaned and transformed datasets using Snowflake SQL.
@@ -41,7 +41,7 @@ The project follows a complete cloud analytics workflow:
 
 ---
 
-## 📊 Insurance Portfolio Analysis
+##  Insurance Portfolio Analysis
 
 The dashboard enables users to analyze:
 
@@ -58,7 +58,7 @@ The dashboard enables users to analyze:
 
 ---
 
-## 📈 Power BI Dashboard
+##  Power BI Dashboard
 
 The dashboard provides interactive visualizations including:
 
@@ -74,7 +74,7 @@ The dashboard provides interactive visualizations including:
 
 ---
 
-## 🧮 Data Modeling & DAX
+##  Data Modeling & DAX
 
 Implemented an optimized Power BI semantic model using:
 
@@ -117,7 +117,7 @@ Interactive Insurance Dashboard
 
 ---
 
-# 📊 Dashboard Insights
+#  Dashboard Insights
 
 The dashboard helps answer important business questions such as:
 
@@ -132,7 +132,7 @@ The dashboard helps answer important business questions such as:
 
 ---
 
-# 🛠 Tools & Technologies
+#  Tools & Technologies
 
 | Tool          | Purpose                                     |
 | ------------- | ------------------------------------------- |
@@ -145,7 +145,7 @@ The dashboard helps answer important business questions such as:
 
 ---
 
-# 🚀 End-to-End Workflow
+#  End-to-End Workflow
 
 1. Upload insurance datasets to AWS S3.
 2. Load data into Snowflake using cloud storage integration.
@@ -158,7 +158,7 @@ The dashboard helps answer important business questions such as:
 
 ---
 
-# 📌 Dashboard Highlights
+#  Dashboard Highlights
 
 * Cloud-based analytics pipeline using AWS and Snowflake.
 * Scalable data warehouse architecture.
@@ -181,7 +181,7 @@ The dashboard helps answer important business questions such as:
 
 ---
 
-# 🎯 Project Outcome
+#  Project Outcome
 
 This project demonstrates an end-to-end cloud business intelligence solution by integrating:
 
